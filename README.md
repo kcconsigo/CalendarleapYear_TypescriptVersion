@@ -1,4 +1,4 @@
-Developed Typescript version for Calendar Leap Year program. I implemented conditional statement for user's input <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/76fe61f1-5f31-49c5-bee2-5999d396a15e" />
+Developed Typescript version for Calendar Leap Year program. I implemented conditional statement for user's input 
 
 
 To check the LeapYear
