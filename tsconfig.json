@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    // ...existing code...
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "module": "commonjs"
+    // ...existing code...
+  }
+}
